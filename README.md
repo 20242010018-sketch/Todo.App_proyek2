@@ -1,3 +1,5 @@
+<img width="300" alt="WhatsApp Image 2026-12-17 at 14 37 17" src="https://github.com/user-attachments/assets/6d570157-917d-4794-9b82-1cdb0c30db0a" />
+
 # Todo.App_proyek2
 # My Tasks (`TodoApp`)
 
